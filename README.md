@@ -37,23 +37,33 @@ CFLAGS   = -c -O3 -std=gnu17 -Wundef
  ```
 
 ### 5. Create Docker Image
-Create a docker image that will serve as the blueprint as for 
+Create a docker image that will serve as the blueprint as for creating the docker containers that will actually run the code
+```
+docker build -t <whatever name you want> 
+```
+The -t flag specifies the name of the image in the build command
 
+### 6. Create and Run Docker Container
+Now that you created a docker image, you can readily run a container that will run the simulation.
+```
+docker run -it <name of the docker image you created>
+```
+The -it command provides a terminal inside the container for you to build and run the simulation.
 
-### 5. Run setup.py
+### 7. Run setup.py
 Run PLUTO's setup script to create a makefile that will allow us to compile the simulation.
 ```
 python3 pluto_package/setup.py
 ```
 Select change makefile and then Linux.gcc.defs. Then, quit the script.
 
-### 6. Compile the simulation
+### 8. Compile the simulation
 Compile the simulation using
 ```
 make
 ```
 
-### 7. Run the simulation
+### 9. Run the simulation
 Run the simulation using
 ```
 ./pluto
