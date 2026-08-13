@@ -1,15 +1,22 @@
-# Kelvin Helmholtz Instability
+# Kelvin Helmholtz Instability Docker Example
 
 ---
 
-This 2D simulation of a Kelvin Helmholtz instability is a basic example of how to use Docker to easily share experiments. It uses PLUTO to do the heavy lifting of running the simulation. 
+This 2D simulation of a Kelvin Helmholtz instability is a basic example of how to use Docker to easily share experiments. It uses PLUTO to do the heavy lifting of running the simulation. An mp4 of the simulation is provided for reference of what the output should look like. 
+
+---
 
 ## How to run 
+
+### 0. Prerequisites
+Make sure the following are installed:
+* git
+* Docker
 
 ### 1. git clone this repo
 
 Run the following command to clone this repo onto your machine
-```git clone  ```
+```git clone git@github.com:JackyL100/Kelvin-Helmholtz-Instability-Docker-Example.git ```
 
 ### 2. Download PLUTO
 
@@ -28,6 +35,10 @@ I encountered an issue with compiling PLUTO within the Docker container related 
 ```
 CFLAGS   = -c -O3 -std=gnu17 -Wundef
  ```
+
+### 5. Create Docker Image
+Create a docker image that will serve as the blueprint as for 
+
 
 ### 5. Run setup.py
 Run PLUTO's setup script to create a makefile that will allow us to compile the simulation.

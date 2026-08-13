@@ -28,10 +28,10 @@ COPY pluto.ini pluto.ini
 COPY definitions.h definitions.h
 
 # setup python
-# RUN python3 -m venv venv
-# ENV PATH="venv/bin:$PATH"
+RUN python3 -m venv venv
+ENV PATH="venv/bin:$PATH"
 
-# RUN pip3 install -r analysis/requirements.txt
+RUN pip3 install -r analysis/requirements.txt
 
 # make output directory for simulation output
 RUN mkdir output
